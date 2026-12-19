@@ -14,6 +14,6 @@ Required layers once code exists:
 | API contract | Status/envelope/fields, auth failures, malformed input, compatibility |
 | Database integration | Migrations, constraints, policies, deletion and retention |
 | Client integration | Google sign-in, API error states, offline/retry behavior, web/Android parity |
-| System/manual | Major product claims from `business-logic-v1.0.md`, including privacy consent and aggregation thresholds |
+| System/manual | Major product claims from `../../analysis/business-logic-v1.0.md`, including privacy consent and aggregation thresholds |
 
 Every lockstep change in 04 needs a focused test. Include least-privilege, expired token, duplicate/retry, empty data, pagination boundary, migration-from-previous-version, and sensitive-data logging drills. Mock external identity/network failures, but keep at least one real integration path before release; mocks alone can hide contract drift.

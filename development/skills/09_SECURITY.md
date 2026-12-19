@@ -6,7 +6,7 @@
 
 ## Threat model
 
-Protect Google identities, authorization decisions, Supabase data, location data, and operational secrets from unauthenticated users, compromised clients, malicious insiders, and accidental log exposure. The business-logic placeholder explicitly calls for Data Privacy Act compliance, location protection, retention limits, no per-user trails, aggregation thresholds, and consent for resale; implementation evidence is absent.
+Protect Google identities, authorization decisions, Supabase data, location data, and operational secrets from unauthenticated users, compromised clients, malicious insiders, and accidental log exposure. The [business-logic placeholder](../../analysis/business-logic-v1.0.md) explicitly calls for Data Privacy Act compliance, location protection, retention limits, no per-user trails, aggregation thresholds, and consent for resale; implementation evidence is absent.
 
 Authentication must verify Google tokens server-side. Authorization must be enforced at the API and database policy layers, not only in web/Android controls. Miss → a forged request or direct database path bypasses the UI.
 

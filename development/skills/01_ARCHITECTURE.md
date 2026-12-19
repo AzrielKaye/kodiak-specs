@@ -21,6 +21,6 @@ Hard boundary: clients must not bypass the API until an explicit design decision
 
 ## Decisions and debt
 
-No accepted decision records, routes, schema, migrations, or commits exist. Highest-ranked debt is defining the system boundary and authoritative data model before implementation; otherwise each client can create incompatible behavior. Next is replacing placeholders in `business-logic-v1.0.md`; otherwise permissions and requirements cannot be tested.
+No accepted decision records, routes, schema, migrations, or commits exist. Highest-ranked debt is defining the system boundary and authoritative data model before implementation; otherwise each client can create incompatible behavior. Next is replacing placeholders in `../../analysis/business-logic-v1.0.md`; otherwise permissions and requirements cannot be tested.
 
 No failure story is reconstructed because there is no incident history or implementation to inspect.

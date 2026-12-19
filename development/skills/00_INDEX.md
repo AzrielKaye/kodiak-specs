@@ -8,7 +8,7 @@
 
 | Task | Start here |
 |---|---|
-| Understand the product | 01, 02, then the placeholder [business logic](../business-logic-v1.0.md) |
+| Understand the product | 01, 02, then the placeholder [business logic](../../analysis/business-logic-v1.0.md) |
 | Change code | 03, 04, 08, 11 |
 | Diagnose a failure | 05, 06, 07, 08 |
 | Release or promote work | 10, then [git guidelines](../git-guidelines.md) |

@@ -8,7 +8,7 @@
 
 | Set | Files/owners | Required check |
 |---|---|---|
-| Product requirements and access | `business-logic-v1.0.md`, API authorization, web routes, Android screens | Verify every user level and feature has an owner and acceptance test. Miss → a UI can expose an unimplemented or unauthorized feature. |
+| Product requirements and access | `../../analysis/business-logic-v1.0.md`, API authorization, web routes, Android screens | Verify every user level and feature has an owner and acceptance test. Miss → a UI can expose an unimplemented or unauthorized feature. |
 | API contract | API route handlers, validators, response types, web client calls, Android client calls | Contract tests for status, envelope, field names, and auth. Miss → one client interprets a valid response as failure. |
 | Data schema | Supabase migrations, API models/validators, client models, seed data | Apply migrations to a clean database and run integrity tests. Miss → deployed clients read missing or differently typed columns. |
 | Roles and errors | Shared role constants, database policies, API authorization, client messages | Test allow and deny paths for every role and error code. Miss → privilege escalation or misleading recovery. |

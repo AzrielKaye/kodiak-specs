@@ -10,7 +10,7 @@ The intended API is described only as communication between Supabase and web/And
 
 Document each route with method, path/version, auth requirement, role policy, request schema, success status/body, error envelope/codes, pagination, idempotency, and privacy classification. Keep validator, handler, client model, and contract test in the same lockstep change (see 04).
 
-Google Sign-In is a stated requirement in [business-logic-v1.0.md](../business-logic-v1.0.md), but provider configuration and token verification are not implemented. Never accept an unverified client identity. Miss → an attacker can impersonate a user.
+Google Sign-In is a stated requirement in [business-logic-v1.0.md](../../analysis/business-logic-v1.0.md), but provider configuration and token verification are not implemented. Never accept an unverified client identity. Miss → an attacker can impersonate a user.
 
 ## Adding an endpoint
 

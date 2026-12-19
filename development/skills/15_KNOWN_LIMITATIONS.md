@@ -7,7 +7,7 @@
 Ranked by surprise risk:
 
 1. **No implementation baseline:** all three application repositories have no committed source, manifests, tests, CI, or deploy files. A runnable architecture and release cannot yet be inferred.
-2. **Requirements are placeholders:** `business-logic-v1.0.md` contains `<Team Name>`, `<Code Name>`, ellipsis requirements, blank roles, and numbered feature placeholders. Permissions and acceptance criteria are not defined.
+2. **Requirements are placeholders:** `../../analysis/business-logic-v1.0.md` contains `<Team Name>`, `<Code Name>`, ellipsis requirements, blank roles, and numbered feature placeholders. Permissions and acceptance criteria are not defined.
 3. **No data contract:** schema, migrations, retention, deletion, indexes, and Supabase policies are unknown (see 07).
 4. **No API contract:** routes, envelope, validators, versioning, and error codes are unknown (see 08).
 5. **No privacy evidence:** the intended privacy principles are stated but not implemented or legally reviewed (see 09).
