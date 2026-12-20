@@ -32,6 +32,7 @@
 4. The app shall use configurable settings for the active period, confirmation reset period, and creation hard cap. Their MVP values shall be 14 days, 14 days, and 30 days respectively: a report becomes inactive after the configured 14-day active period, a confirmation resets that period to configured 14 days, and no report remains active beyond the configured 30-day hard cap from creation.
 5. The app shall allow users to confirm availability or flag that a vacancy is no longer available, without displaying reputation scores.
 6. The app shall allow users to report spam, wrong location, misleading information, or no longer available vacancies into a simple moderation queue.
+7. The app shall support secure account registration, sign-in, and sign-out, with Google available as a sign-in option.
 
 ## Required Solution Layers
 

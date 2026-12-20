@@ -9,6 +9,8 @@ TEAM: TRAJECT
 # Project Estimation (Target)
 Kodiak
 
+# This estimate predates Google sign-in; re-estimate after its provider integration and data interactions are designed.
+
 ## Data List
 Data Group,Function Code,DET,RET
 Accounts and Roles,ILF,2,1
@@ -16,9 +18,6 @@ Vacancy Reports,ILF,6,1
 Community Feedback,ILF,2,1
 Moderation Reports,ILF,1,1
 Lifecycle Settings,ILF,3,1
-Subscription Access,ILF,2,1
-Sponsorship Placements,ILF,1,1
-Payment Gateway,EIF,2,1
 
 ## Process List
 Process,Function Code,DET,FTR
@@ -36,7 +35,4 @@ Protect vacancy locations,EO,1,1
 Manage vacancy lifecycle,EO,4,2
 Confirm or flag vacancy,EI,1,2
 Report problematic vacancy information,EI,1,2
-Use subscriptions and sponsorships,EQ,1,2
-Use subscriptions and sponsorships: Purchase subscription access,EI,1,2
-Use subscriptions and sponsorships: View sponsorship placements,EQ,1,1
 ```

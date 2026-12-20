@@ -13,6 +13,7 @@ A. Authenticate users
     a. Sign up
     b. Sign in
     c. Sign out
+    g. Sign in with Google
     l. Show authentication error
 B. Manage accounts and roles
 C. Access clients
@@ -23,9 +24,6 @@ F. Protect vacancy locations
 G. Manage vacancy lifecycle
 H. Confirm or flag vacancy
 I. Report problematic vacancy information
-J. Use subscriptions and sponsorships
-    j. Purchase subscription access
-    k. View sponsorship placements
 
 ## Actors
 1. System Administrator
@@ -33,7 +31,7 @@ J. Use subscriptions and sponsorships
 3. Moderator
 4. Contributor
 5. Guest
-6. Payment Gateway
+6. Google Identity Provider
 
 ## Generalizations
 
@@ -43,6 +41,7 @@ J. Use subscriptions and sponsorships
 3 -> A
 4 -> A
 5 -> A
+6 -> g
 B <- {1, 2}
 1 -> C
 2 -> C
@@ -75,21 +74,17 @@ B <- {1, 2}
 1 -> I
 2 -> I
 3 -> I
-4 -> J
-5 -> J
-J <- 6
 
 ## Relationships
-A -> {a, b, c}
+A -> {a, b, c, g}
 l <- A
 D -> d
-J -> {j, k}
 
 ## Specifications
 A:
-- pre-condition: The user has access to a client.
+- pre-condition: The user has access to a client and a Google account when selecting Google sign-in.
 - post-condition: The user's account session reflects the selected authentication action.
-- exception: If the account details are invalid, then show an authentication error on the authentication view.
+- exception: If the account details are invalid or Google sign-in cannot be completed, then show an authentication error on the authentication view.
 B:
 - pre-condition: The administrator is signed in with account-management permission.
 - post-condition: The selected account or role reflects the administrator's change.
@@ -122,16 +117,12 @@ I:
 - pre-condition: The user can identify problematic vacancy information.
 - post-condition: The issue is placed in the moderation queue with its selected report reason.
 - exception: If the issue report is incomplete, then show a validation error on the report view.
-J:
-- pre-condition: The user has opened the subscription or sponsorship area.
-- post-condition: The user can access the selected subscription or sponsorship interaction.
-- exception: If the payment gateway rejects a subscription transaction, then show a payment error on the subscription view.
 
 ## Basic flow
 A:
-1. The user opens the authentication view. -> The system shows sign-up, sign-in, and sign-out actions.
-2. The user selects an authentication action. -> The system shows the corresponding account form or ends the session.
-3. The user submits valid account information. -> The system updates the account session and opens the client.
+1. The user opens the authentication view. -> The system shows sign-up, sign-in, sign-out, and Google sign-in actions.
+2. The user selects an authentication action. -> The system shows the corresponding account form, starts Google sign-in, or ends the session.
+3. The user submits valid account information or completes Google sign-in. -> The system updates the account session and opens the client.
 B:
 1. The administrator opens account management. -> The system shows accounts and their assigned roles.
 2. The administrator changes an account or role. -> The system validates the administrator's permission.
@@ -158,8 +149,4 @@ H:
 I:
 1. The user opens the report action. -> The system shows the available problematic-information reasons.
 2. The user selects a reason and submits the report. -> The system places the report in the moderation queue.
-J:
-1. The user opens the subscription or sponsorship area. -> The system shows subscription access and identified sponsorship placements.
-2. The user selects subscription access. -> The system sends the transaction request to the payment gateway.
-3. The payment gateway accepts the transaction. -> The system records the subscription access.
 ```

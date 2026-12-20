@@ -9,6 +9,8 @@ TEAM: TRAJECT
 # Project Estimation (Target)
 Kodiak
 
+# This estimate predates Google sign-in; re-estimate after its provider integration and data interactions are designed.
+
 ## Data List
 Data Group
 Accounts and Roles
@@ -16,9 +18,6 @@ Vacancy Reports
 Community Feedback
 Moderation Reports
 Lifecycle Settings
-Subscription Access
-Sponsorship Placements
-Payment Gateway
 
 ## Process List
 Process,Elementary Processes
@@ -36,7 +35,4 @@ Protect vacancy locations,1
 Manage vacancy lifecycle,3
 Confirm or flag vacancy,2
 Report problematic vacancy information,1
-Use subscriptions and sponsorships,2
-Use subscriptions and sponsorships: Purchase subscription access,1
-Use subscriptions and sponsorships: View sponsorship placements,1
 ```

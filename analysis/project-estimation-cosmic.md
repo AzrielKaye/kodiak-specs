@@ -9,6 +9,8 @@ TEAM: TRAJECT
 # Project Estimation (Target)
 Kodiak
 
+# This estimate predates Google sign-in; re-estimate after its provider integration and data interactions are designed.
+
 ## Data List
 Data Group
 Accounts and Roles
@@ -16,9 +18,6 @@ Vacancy Reports
 Community Feedback
 Moderation Reports
 Lifecycle Settings
-Subscription Access
-Sponsorship Placements
-Payment Gateway
 
 ## Process List
 Process,Functional Process,Layer,Trigger,User
@@ -36,9 +35,6 @@ Protect vacancy locations,Protect vacancy locations,Back-end,The system receives
 Manage vacancy lifecycle,Manage vacancy lifecycle,Back-end,The system reads lifecycle settings or reaches an expiration condition,System Administrator; Administrator; Moderator; Contributor; Guest
 Confirm or flag vacancy,Confirm or flag vacancy,Front-end (Android),Contributor selects confirmation or no-longer-available feedback,Contributor
 Report problematic vacancy information,Report problematic vacancy information,Front-end (Android),User submits a problematic-information report,System Administrator; Administrator; Moderator; Contributor
-Use subscriptions and sponsorships,Use subscriptions and sponsorships,Front-end (Web),User opens the subscription or sponsorship area,Contributor; Guest
-Use subscriptions and sponsorships: Purchase subscription access,Use subscriptions and sponsorships: Purchase subscription access,Back-end,User selects subscription access,Contributor; Guest; Payment Gateway
-Use subscriptions and sponsorships: View sponsorship placements,Use subscriptions and sponsorships: View sponsorship placements,Front-end (Web),User opens the sponsorship area,Contributor; Guest
 
 ## Movement List
 Process,Functional Process,Movement,Data Group
@@ -88,15 +84,4 @@ Report problematic vacancy information,Report problematic vacancy information,En
 Report problematic vacancy information,Report problematic vacancy information,Write,Moderation Reports
 Report problematic vacancy information,Report problematic vacancy information,Read,Vacancy Reports
 Report problematic vacancy information,Report problematic vacancy information,Exit,Moderation Reports
-Use subscriptions and sponsorships,Use subscriptions and sponsorships,Entry,Subscription Access
-Use subscriptions and sponsorships,Use subscriptions and sponsorships,Read,Subscription Access
-Use subscriptions and sponsorships,Use subscriptions and sponsorships,Read,Sponsorship Placements
-Use subscriptions and sponsorships,Use subscriptions and sponsorships,Exit,Sponsorship Placements
-Use subscriptions and sponsorships: Purchase subscription access,Use subscriptions and sponsorships: Purchase subscription access,Entry,Subscription Access
-Use subscriptions and sponsorships: Purchase subscription access,Use subscriptions and sponsorships: Purchase subscription access,Read,Payment Gateway
-Use subscriptions and sponsorships: Purchase subscription access,Use subscriptions and sponsorships: Purchase subscription access,Write,Subscription Access
-Use subscriptions and sponsorships: Purchase subscription access,Use subscriptions and sponsorships: Purchase subscription access,Exit,Subscription Access
-Use subscriptions and sponsorships: View sponsorship placements,Use subscriptions and sponsorships: View sponsorship placements,Entry,Sponsorship Placements
-Use subscriptions and sponsorships: View sponsorship placements,Use subscriptions and sponsorships: View sponsorship placements,Read,Sponsorship Placements
-Use subscriptions and sponsorships: View sponsorship placements,Use subscriptions and sponsorships: View sponsorship placements,Exit,Sponsorship Placements
 ```
